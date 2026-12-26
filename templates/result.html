@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Expense Result</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>Expense Tracker</h1>
+    </header>
+
+    <main>
+      <section class="result-box">
+        {% if success %}
+
+        <h2 class="success">Success!</h2>
+
+        <p>{{ message }}</p>
+
+        <h3>Expense Details</h3>
+
+        <p>Expense Name: {{ expense.name }}</p>
+
+        <p>Category: {{ expense.category }}</p>
+
+        <p>Amount: ₹ {{ "%.2f"|format(expense.amount) }}</p>
+
+        {% else %}
+
+        <h2 class="error">Error!</h2>
+
+        <p>{{ message }}</p>
+
+        {% endif %}
+
+        <a href="/" class="button"> Back to Home </a>
+      </section>
+    </main>
+  </body>
+</html>

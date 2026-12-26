@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f5f9;
+  color: #333;
+}
+
+header {
+  background-color: #243b55;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 12px;
+  font-weight: bold;
+}
+
+main {
+  width: 85%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+section {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.summary {
+  text-align: center;
+  background-color: #e1f5e9;
+}
+
+.summary h1 {
+  color: #16834a;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button,
+.button {
+  background-color: #243b55;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+button:hover,
+.button:hover {
+  background-color: #365b7d;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #243b55;
+  color: white;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
+
+.result-box,
+.about-box {
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #243b55;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  main {
+    width: 95%;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 6px;
+  }
+
+  th,
+  td {
+    padding: 7px;
+    font-size: 13px;
+  }
+}
